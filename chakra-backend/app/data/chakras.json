@@ -1,0 +1,66 @@
+[
+  {
+    "id": "root",
+    "chakra_id": "root",
+    "name": "Root Chakra",
+    "shape": "sphere",
+    "position": [0.0, -6.0, 0.0],
+    "color": "#ff0000",
+    "radius": 0.99
+  },
+  {
+    "id": "sacral",
+    "chakra_id": "sacral",
+    "name": "Sacral Chakra",
+    "shape": "sphere",
+    "position": [0.0, -4.0, 0.0],
+    "color": "#ff7f00",
+    "radius": 0.99
+  },
+  {
+    "id": "solar_plexus",
+    "chakra_id": "solar_plexus",
+    "name": "Solar Plexus Chakra",
+    "shape": "sphere",
+    "position": [0.0, -2.0, 0.0],
+    "color": "#ffff00",
+    "radius": 0.99
+  },
+  {
+    "id": "heart",
+    "chakra_id": "heart",
+    "name": "Heart Chakra",
+    "shape": "sphere",
+    "position": [0.0, 0.0, 0.0],
+    "color": "#00ff99",
+    "radius": 0.99,
+    "wobble": true
+  },
+  {
+    "id": "throat",
+    "chakra_id": "throat",
+    "name": "Throat Chakra",
+    "shape": "sphere",
+    "position": [0.0, 2.0, 0.0],
+    "color": "#00aaff",
+    "radius": 0.99
+  },
+  {
+    "id": "third_eye",
+    "chakra_id": "third_eye",
+    "name": "Third Eye Chakra",
+    "shape": "sphere",
+    "position": [0.0, 4.0, 0.0],
+    "color": "#6666ff",
+    "radius": 0.99
+  },
+  {
+    "id": "crown",
+    "chakra_id": "crown",
+    "name": "Crown Chakra",
+    "shape": "sphere",
+    "position": [0.0, 6.0, 0.0],
+    "color": "#cc99ff",
+    "radius": 0.99
+  }
+]
